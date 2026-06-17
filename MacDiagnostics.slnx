@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/SolutionItems/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="MacDiagnostics/MacDiagnostics.csproj" />
+</Solution>
